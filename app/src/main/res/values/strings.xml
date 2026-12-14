@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="standard">Standard</string>
+    <string name="menu">Calculator menu</string>
+    <string name="history">History</string>
+    <string name="memory">Memory</string>
+    <string name="close_panel">Close panel</string>
+    <string name="clear_history">Clear history</string>
+    <string name="no_history">No calculations yet</string>
+    <string name="no_memory">Memory is empty</string>
+    <string name="divide_by_zero">Cannot divide by zero</string>
+    <string name="negative_root">Cannot take the square root of a negative number</string>
+    <string name="out_of_range">Number out of range</string>
+    <string name="decimal">.</string>
+    <string name="decimal_name">Decimal point</string>
+    <string name="add">Add</string>
+    <string name="subtract">Subtract</string>
+    <string name="multiply">Multiply</string>
+    <string name="divide">Divide</string>
+    <string name="percent">Percent</string>
+    <string name="clear_entry">Clear entry</string>
+    <string name="clear">Clear calculation</string>
+    <string name="backspace">Delete last digit</string>
+    <string name="reciprocal">Reciprocal</string>
+    <string name="square">Square</string>
+    <string name="square_root">Square root</string>
+    <string name="change_sign">Change sign</string>
+    <string name="equals_key">Equals</string>
+    <string name="memory_clear">Clear memory</string>
+    <string name="memory_recall">Recall from memory</string>
+    <string name="memory_add">Add to memory</string>
+    <string name="memory_subtract">Subtract from memory</string>
+    <string name="memory_store">Store in memory</string>
+    <string name="expand">Enlarge display</string>
+    <string name="collapse">Restore display</string>
+
+    <string name="key_percent" formatted="false">%</string>
+    <string name="key_clear_entry">CE</string>
+    <string name="key_clear">C</string>
+    <string name="key_reciprocal">¹⁄ₓ</string>
+    <string name="key_square">x²</string>
+    <string name="key_square_root">²√x</string>
+    <string name="key_divide">÷</string>
+    <string name="key_multiply">×</string>
+    <string name="key_subtract">−</string>
+    <string name="key_add">+</string>
+    <string name="key_change_sign">⁺∕₋</string>
+    <string name="key_equals_key">=</string>
+    <string name="key_memory_clear">MC</string>
+    <string name="key_memory_recall">MR</string>
+    <string name="key_memory_add">M+</string>
+    <string name="key_memory_subtract">M−</string>
+    <string name="key_memory_store">MS</string>
+    <string name="key_memory">M⌄</string>
+    <string name="key_digit0">0</string>
+    <string name="key_digit1">1</string>
+    <string name="key_digit2">2</string>
+    <string name="key_digit3">3</string>
+    <string name="key_digit4">4</string>
+    <string name="key_digit5">5</string>
+    <string name="key_digit6">6</string>
+    <string name="key_digit7">7</string>
+    <string name="key_digit8">8</string>
+    <string name="key_digit9">9</string>
+</resources>

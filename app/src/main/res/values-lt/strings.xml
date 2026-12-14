@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">Skaičiuotuvas</string>
+    <string name="standard">Standartinis</string>
+    <string name="menu">Skaičiuotuvo meniu</string>
+    <string name="history">Istorija</string>
+    <string name="memory">Atmintis</string>
+    <string name="close_panel">Užverti skydelį</string>
+    <string name="clear_history">Išvalyti istoriją</string>
+    <string name="no_history">Skaičiavimų dar nėra</string>
+    <string name="no_memory">Atmintis tuščia</string>
+    <string name="divide_by_zero">Dalyba iš nulio negalima</string>
+    <string name="negative_root">Negalima ištraukti neigiamo skaičiaus šaknies</string>
+    <string name="out_of_range">Skaičius viršija ribas</string>
+    <string name="decimal">,</string>
+    <string name="decimal_name">Dešimtainis kablelis</string>
+    <string name="add">Sudėti</string>
+    <string name="subtract">Atimti</string>
+    <string name="multiply">Dauginti</string>
+    <string name="divide">Dalyti</string>
+    <string name="percent">Procentai</string>
+    <string name="clear_entry">Išvalyti įvestį</string>
+    <string name="clear">Išvalyti skaičiavimą</string>
+    <string name="backspace">Ištrinti paskutinį skaitmenį</string>
+    <string name="reciprocal">Atvirkštinis skaičius</string>
+    <string name="square">Pakelti kvadratu</string>
+    <string name="square_root">Kvadratinė šaknis</string>
+    <string name="change_sign">Pakeisti ženklą</string>
+    <string name="equals_key">Lygu</string>
+    <string name="memory_clear">Išvalyti atmintį</string>
+    <string name="memory_recall">Atkurti iš atminties</string>
+    <string name="memory_add">Pridėti prie atminties</string>
+    <string name="memory_subtract">Atimti iš atminties</string>
+    <string name="memory_store">Įrašyti į atmintį</string>
+    <string name="expand">Padidinti ekraną</string>
+    <string name="collapse">Atkurti ekraną</string>
+
+    <string name="key_percent" formatted="false">%</string>
+    <string name="key_clear_entry">CE</string>
+    <string name="key_clear">C</string>
+    <string name="key_reciprocal">¹⁄ₓ</string>
+    <string name="key_square">x²</string>
+    <string name="key_square_root">²√x</string>
+    <string name="key_divide">÷</string>
+    <string name="key_multiply">×</string>
+    <string name="key_subtract">−</string>
+    <string name="key_add">+</string>
+    <string name="key_change_sign">⁺∕₋</string>
+    <string name="key_equals_key">=</string>
+    <string name="key_memory_clear">MC</string>
+    <string name="key_memory_recall">MR</string>
+    <string name="key_memory_add">M+</string>
+    <string name="key_memory_subtract">M−</string>
+    <string name="key_memory_store">MS</string>
+    <string name="key_memory">M⌄</string>
+    <string name="key_digit0">0</string>
+    <string name="key_digit1">1</string>
+    <string name="key_digit2">2</string>
+    <string name="key_digit3">3</string>
+    <string name="key_digit4">4</string>
+    <string name="key_digit5">5</string>
+    <string name="key_digit6">6</string>
+    <string name="key_digit7">7</string>
+    <string name="key_digit8">8</string>
+    <string name="key_digit9">9</string>
+</resources>

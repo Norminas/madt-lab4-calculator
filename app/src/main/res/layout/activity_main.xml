@@ -1,0 +1,144 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screen"
+    style="@style/Screen">
+    <FrameLayout style="@style/Readout">
+        <LinearLayout
+            android:id="@+id/readout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageButton
+                    android:id="@+id/menu"
+                    style="@style/Icon"
+                    android:contentDescription="@string/menu"
+                    android:src="@drawable/ic_menu" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:fontFamily="sans-serif-medium"
+                    android:maxLines="1"
+                    android:text="@string/standard"
+                    android:textColor="@color/ink"
+                    android:textSize="21sp" />
+                <ImageButton
+                    android:id="@+id/expand"
+                    style="@style/Icon"
+                    android:contentDescription="@string/expand"
+                    android:src="@drawable/ic_expand" />
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="6" />
+                <ImageButton
+                    android:id="@+id/history"
+                    style="@style/Icon"
+                    android:contentDescription="@string/history"
+                    android:src="@drawable/ic_history" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/expression"
+                style="@style/Formula"
+                android:layout_marginStart="14dp"
+                android:layout_marginEnd="14dp"
+                android:ellipsize="start"
+                android:maxLines="1"
+                android:minHeight="24dp" />
+
+            <TextView
+                android:id="@+id/display"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:accessibilityLiveRegion="polite"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="end|center_vertical"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:textColor="@color/ink"
+                android:textDirection="ltr"
+                android:textSize="52sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+                <Button android:id="@+id/memory_clear" style="@style/Key.Memory"
+                    android:text="@string/key_memory_clear"
+                    android:contentDescription="@string/memory_clear" />
+                <Button android:id="@+id/memory_recall" style="@style/Key.Memory"
+                    android:text="@string/key_memory_recall"
+                    android:contentDescription="@string/memory_recall" />
+                <Button android:id="@+id/memory_add" style="@style/Key.Memory"
+                    android:text="@string/key_memory_add"
+                    android:contentDescription="@string/memory_add" />
+                <Button android:id="@+id/memory_subtract" style="@style/Key.Memory"
+                    android:text="@string/key_memory_subtract"
+                    android:contentDescription="@string/memory_subtract" />
+                <Button android:id="@+id/memory_store" style="@style/Key.Memory"
+                    android:text="@string/key_memory_store"
+                    android:contentDescription="@string/memory_store" />
+                <Button android:id="@+id/memory" style="@style/Key.Memory"
+                    android:text="@string/key_memory"
+                    android:contentDescription="@string/memory" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <View
+            android:id="@+id/scrim"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/scrim"
+            android:contentDescription="@string/close_panel"
+            android:focusable="true"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/controls"
+        style="@style/Controls">
+        <include android:id="@+id/keypad" layout="@layout/keypad" />
+        <LinearLayout
+            android:id="@+id/panel"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/panel"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <ListView
+                android:id="@+id/panel_list"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:divider="@null"
+                android:paddingTop="12dp" />
+            <TextView
+                android:id="@+id/empty"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:textColor="@color/secondary"
+                android:textSize="16sp"
+                android:visibility="gone" />
+            <ImageButton
+                android:id="@+id/erase"
+                style="@style/Icon"
+                android:layout_gravity="end"
+                android:layout_marginEnd="4dp"
+                android:contentDescription="@string/clear_history"
+                android:src="@drawable/ic_trash" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

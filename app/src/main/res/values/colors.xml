@@ -1,0 +1,11 @@
+<resources>
+    <color name="surface">#F3F3F3</color>
+    <color name="ink">#191919</color>
+    <color name="secondary">#595959</color>
+    <color name="stroke">#E2E2E2</color>
+    <color name="operator">#F9F9F9</color>
+    <color name="number">#FFFFFF</color>
+    <color name="accent">#005A9E</color>
+    <color name="ripple">#28005A9E</color>
+    <color name="scrim">#4D000000</color>
+</resources>
